@@ -1,7 +1,7 @@
 {
-  "version": "1.2.19",
-  "latest_version": "1.2.20",
+  "version": "1.2.21",
+  "latest_version": "1.2.21",
   "download_url": "https://github.com/DigiTuneLtd/Public_Releases/raw/main/DigiTune_Connect_Setup.exe",
-  "notes": "Adds functionality for tuning partners: a garage's cars are registered as soon as the ECU is plugged in, and one car can be worked on from several laptops. Also improves onboard wideband readings.",
-  "built_from": "35d7a7322a1d4e761b30195e91e5fe898c6f0232"
+  "notes": "Jobs now wait for your ECU's tune to be read before carrying on, instead of continuing without it, and the results you send include the information your tuner needs to diagnose a problem.",
+  "built_from": "a79288d0f3214cabdaa7a24785022c4f2801a19f"
 }
