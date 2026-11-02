@@ -248,8 +248,8 @@
   },
   "src.ErrorLog": {
    "package": false,
-   "sha256": "d3004d36e44a3b0be9eb4437e8064efc772f2e3776c359c44135e4c3f874ac7a",
-   "size": 20783,
+   "sha256": "e3950a49b801ecd1b1ca21c790987708acdef7fcd4950dcc080b0c20abf6724d",
+   "size": 20726,
    "source": "34942eb4457fa8045e3ce35b13e40a4e2e18ad60f349636bcc530a81a1282967"
   },
   "src.Eula": {
@@ -284,8 +284,8 @@
   },
   "src.Functions": {
    "package": false,
-   "sha256": "a0ff1da47dd07836220db676ac72310dbe197122be3be2ad9c3234202bdb4fab",
-   "size": 681108,
+   "sha256": "24af56d036679c2235dc211f6b8333daa9ebbec921d74cafbbd469507360861b",
+   "size": 679842,
    "source": "172d2ded13eb00f21e6ca96793b2574142ab4ef2bccb46e4b51d8cb6b055c421"
   },
   "src.GUI_Functions.Announcer": {
@@ -548,7 +548,7 @@
   },
   "src.GUI_Functions.pages.WorkflowPage": {
    "package": false,
-   "sha256": "a559380fa95d1f177cf185c5e57b9ec286135b0d5059e47f0bb0802e20456c59",
+   "sha256": "3caff8db9e976165bf3b79d0c6e89617bfdbbf95058f0f2c0cda3c1ecabc8a4f",
    "size": 370942,
    "source": "f66ead334dacb74adf0d89b56ab235b6ea6a105b826e5fbbdc1311aef0c97bb3"
   },
@@ -1550,7 +1550,7 @@
   },
   "src.Workflow.apphost": {
    "package": false,
-   "sha256": "5227eb2b47e3f4db9f16803f73e701503b8f4030df8dcd76072e0aa9e05c73b0",
+   "sha256": "a4eebf30b48a4dbc40a5dd240477dffb15cded333931ed7b3b8b1387d28583fa",
    "size": 197097,
    "source": "3d312887731a4fe5db8e5bfe10640c31008101547ae064ce68fcead7f5cf42d4"
   },
@@ -1682,7 +1682,7 @@
   },
   "src.Workflow.result": {
    "package": false,
-   "sha256": "a8623f36e9466fa2d05761f46ce94d16e0ee85d64daf6079a54a2580c0ff3faa",
+   "sha256": "7d2b41885d81143b06ed3e8c4501595e57a671566e3271df4262a8f357f8054b",
    "size": 110307,
    "source": "40f7ffb31012a4219fec3d38684764ffa5c474ecaef9cd188b62868b2eaaec2f"
   },
@@ -1694,7 +1694,7 @@
   },
   "src.Workflow.runner": {
    "package": false,
-   "sha256": "144a89fdcab6ed943f818e01e496a5d4fa267ff07780086085c0331b9f331c35",
+   "sha256": "1dd69ce70f7941136aacaeb37fa5b6de189ded44f893059f372092725b6d2a98",
    "size": 397056,
    "source": "1e2e973d17a24d688c63bbd6e90e48beec0155157c9c9534cd81420dc59f2561"
   },
@@ -1778,8 +1778,8 @@
   },
   "src.version": {
    "package": false,
-   "sha256": "4dc240968c612b172f63a6f5450a41b6299b5f2a62ef2de62489ca8cc91ec3b9",
-   "size": 805,
+   "sha256": "1fcf0b5792497c0cd65ca008b7fe459a5d3a35dc61ad645124db92fafc0a8284",
+   "size": 802,
    "source": "27c9f03c8174af98630c59b45e4e3c958da4872727f7f13ed01c57bc2ebf37d1"
   },
   "src.zerowidth_codec": {
@@ -1790,19 +1790,19 @@
   }
  },
  "notes": "Jobs now wait for your ECU's tune to be read before carrying on, instead of continuing without it, and the results you send include the information your tuner needs to diagnose a problem.",
- "platform": "17e0108cb99eefeb1bcdf5cc005e61847a23c6b23887135aca87b32a69268587",
+ "platform": "5b00a00dc1a07f444dd9bc69b32b8feabd84344457d07e54c2fb2f028e569ea8",
  "platform_parts": {
-  "binaries": "7a32f6c9c4ee454fd53523cbe6c32f6f06fa3e4f6038153dacb5f60d8e0cd428",
+  "binaries": "0ad677724cbe70c6ec7ed089f3ea8c74ed40912db711af546b7e9615bd4e373b",
   "boot": "bcb6c01cad6607f36e14a466823a9e100bff7b35d0761e69123045b9a19c40c3",
-  "data": "a2b7de4e934e71d2fee78306e5441d3844c1d0139eec448ccc79686ec47cdc1d",
+  "data": "e8946f4886cbc168b4efbed589a5e8b6547453bc0efd7cfa951823305172bb2a",
   "pyarmor": "9.1.9",
   "python": "cp312-cb0d0d0a",
   "schemas": "5059190d437e93eda34cdf3e03b5bb602ce36d6fc4dbc99a2bcfd27b99f04725",
   "stdlib": "9b9dbbe9483197045ceb60ad32e6e649f64f010742a4d2f3be14e6492899af3a",
-  "third_party": "4a1ca1d17aec91178b4fde8b8689e9fc3d39440247137a9aa60e2afae33bb783"
+  "third_party": "fbe1af4f7897e06ceb32a977087f93010c3de71eeb7e98fd2298fc1707b0143e"
  },
  "product": "client",
- "published": "2026-11-02T00:31:52Z",
+ "published": "2026-11-02T09:22:50Z",
  "schema": 1,
  "version": "1.2.21"
 }

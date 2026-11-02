@@ -1,4 +1,4 @@
 {
- "key_id": "dt-issuer",
- "signature": "VGrEeQ66rKnVgqRrWPbobRSl8XPMq5rpfA3PeVVM6IY8tfhcMEO1lr+zJdCBQAp5jnLaX4aR3ndr8peJqL2mCA=="
+ "key_id": "dt-2026-01",
+ "signature": "wTiJAWVxVf326Um5dTUb9FFc5Lu8FxEIjSuq3SJxewSx29TE+Uk4EksSbviw0xVXtDket++ciyNmEllEushOCg=="
 }
