@@ -1,8 +1,8 @@
 {
   "version": "1.2.6",
-  "latest_version": "1.2.20",
+  "latest_version": "1.2.23",
   "download_url": "https://github.com/DigiTuneLtd/Public_Releases/raw/main/DigiTune_GTS_Setup.exe",
-  "notes": "Adds functionality for tuning partners: a garage's cars are registered as soon as the ECU is plugged in, and one car can be worked on from several laptops. Also improves onboard wideband readings.",
-  "built_from": "35d7a7322a1d4e761b30195e91e5fe898c6f0232",
+  "notes": "Improved UI for multi-car users.",
+  "built_from": "00ed9f63e5f272a423d5e90c0263d1e30b9b329f",
   "connect_download_url": "https://github.com/DigiTuneLtd/Public_Releases/raw/main/DigiTune_Connect_Setup.exe"
 }
