@@ -1,7 +1,7 @@
 {
-  "version": "1.2.23",
-  "latest_version": "1.2.23",
+  "version": "1.2.24",
+  "latest_version": "1.2.24",
   "download_url": "https://github.com/DigiTuneLtd/Public_Releases/raw/main/DigiTune_Connect_Setup.exe",
-  "notes": "Improved UI for multi-car users.",
-  "built_from": "00ed9f63e5f272a423d5e90c0263d1e30b9b329f"
+  "notes": "Improved multi car UI and VVT tuning.",
+  "built_from": "01451c27b4b14470476cd0037dc1c7b94f5f20e9"
 }
