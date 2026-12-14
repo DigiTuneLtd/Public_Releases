@@ -1,7 +1,7 @@
 {
   "version": "1.2.25",
   "latest_version": "1.2.25",
-  "download_url": "https://github.com/DigiTuneLtd/Public_Releases/raw/main/DigiTune_GTS-x86_64.AppImage",
-  "notes": "First release for Linux.",
-  "built_from": "2b748516779e7cfed7b0d21cde1a8c7c84941970"
+  "download_url": "https://github.com/DigiTuneLtd/Public_Releases/raw/main/DigiTune_GTS-x86_64.tar.gz",
+  "notes": "First release for Linux, now as a .tar.gz: extract it and double-click the AppImage inside. The app adds itself to the applications menu, opens DigiTune files when double-clicked, and offers to fix access to the ECU's USB port when Linux blocks it.",
+  "built_from": "89fa58f1a85ed6c339057cc1cfc9c37939083226"
 }
