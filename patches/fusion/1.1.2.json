@@ -1,0 +1,319 @@
+{
+ "blob_dir": "patches/fusion/blobs/cp312-cb0d0d0a",
+ "data": {
+  "help/analogue-inputs.html": "4a06ac05be1d493375784b0737ceaed87f5240e3e26ad1467d8cc685148c75d6",
+  "help/analogue-outputs.html": "1f338f4e790ff24f910dc4e660e2d84e44a0a8e3afcecbfd3da2bd8b6bc12ed8",
+  "help/can-receive.html": "7cc93faa89e71583ff168aa22a93fcb883c59704b0b406ceddf6854e6a364c8d",
+  "help/can-transmit.html": "984f72a54f63c5a8fdac1134c73bfd33ad88dc08c5cebaa5b478438b16f93778",
+  "help/config-files.html": "0a1e6837ec4bf1b8c08bc14aaaf4122814e9c7c97e60160ec8bee96a9e411b18",
+  "help/constants.html": "e620bb9f1af4c0262c28baf0dac0112d97267a4b109888b88af92c7d0203a203",
+  "help/dbw.html": "f8428a0da458ccab2eb2f08c3246dc64a42d4dd226acbf11b04295c78d7b3bd4",
+  "help/digital-inputs.html": "c145bacbf606090bccc1e71b428f3ffca361638be261514ddd22e9881f91e65f",
+  "help/digital-outputs.html": "6bd095d7d924839475ae17c24d0eb2a74848bcea314ae2daeb8caf65963f3d48",
+  "help/firmware-update.html": "defb7bd59ca727cf725da34376214305c1a0b31e53cc2ddeb6ab83985a966171",
+  "help/index.html": "9b42105c44e71812a7da3084ff5e6146171e585c349d51ed242f8ef88269cdf8",
+  "help/logging.html": "f98e235a16804eff217fe2e51f9f9a25ccf02e9f5625c92ab94c3f2be00f23d6",
+  "help/logic.html": "5021a76f1416226e0956cc6c3ffdee1597f931fb00bad0660107bffdc8dde23c",
+  "help/math.html": "57113d2f84dcd14fb14f72d058f274a7b5bb5131f53b183fb2d61a783d46a619",
+  "help/monitor.html": "0fc5754a092904e8c913eddd3b64590a63488ab97ac049609b77ab9a241103db",
+  "help/obd.html": "686ed5726457e953ae7834b54bf32838f5540c084fe41e738f5b398e290cfaa9",
+  "help/pid.html": "05d69824dfebd8936cf4fe1730ef3fa525bc8d2055fc7a142e7bdfc7f63bfdbe",
+  "help/pinout.html": "f735212df913898c2cd473fdecae6f65200ed62e0467cd70c1f60b88835f66b9",
+  "help/power-outputs.html": "123179cbc60e9ff4d67cb1a2960109de75414c9cf7116f2e245b9e53c0aa6d98",
+  "help/quick-start.html": "636404d5238177110cc644f0196be0a21a4b46eacd86394f77839d910f77d7f0",
+  "help/timers.html": "b15d8cc86ecaebd9bf06c7d3872adb8adfa9319dccba5ef1914c0999d06af615"
+ },
+ "data_sizes": {
+  "help/analogue-inputs.html": 1064,
+  "help/analogue-outputs.html": 976,
+  "help/can-receive.html": 1331,
+  "help/can-transmit.html": 1247,
+  "help/config-files.html": 976,
+  "help/constants.html": 798,
+  "help/dbw.html": 2092,
+  "help/digital-inputs.html": 1158,
+  "help/digital-outputs.html": 1111,
+  "help/firmware-update.html": 1218,
+  "help/index.html": 1629,
+  "help/logging.html": 936,
+  "help/logic.html": 1183,
+  "help/math.html": 994,
+  "help/monitor.html": 1049,
+  "help/obd.html": 1108,
+  "help/pid.html": 1491,
+  "help/pinout.html": 827,
+  "help/power-outputs.html": 1032,
+  "help/quick-start.html": 1552,
+  "help/timers.html": 1217
+ },
+ "format": "digitune-app-patch",
+ "modules": {
+  "src.AppPatch": {
+   "package": false,
+   "sha256": "2d10b258e734b3b64eb149f75e09f5bda51ad7044a0502c01b76d695e526676f",
+   "size": 13383,
+   "source": "ab6f150158919255100a5a0d80eb5a68231a497d5e3bbc918be923d9059a607c"
+  },
+  "src.ConfigClasses": {
+   "package": false,
+   "sha256": "d09b9eafcc1cfa6dd105789db271d911f14eac70dcb2f67352fd49d9cde4ddaa",
+   "size": 17127,
+   "source": "b6895c7be02321db4ab4633d93364125743dbfd515614a05e8670a254ed315d1"
+  },
+  "src.ConfigFiles": {
+   "package": false,
+   "sha256": "74be985bcb3f883ebf5a88cbb8f4335f38ca7ede778a89867859830d16ef8b7f",
+   "size": 5336,
+   "source": "a858001e4d293024fb3401565e3cf180c712d8bcd39a612e3642198bcdf68183"
+  },
+  "src.DBC_Loader.DBCLoader": {
+   "package": false,
+   "sha256": "d3e70a735611ff7fdd748750db7d192bb43a9b8f2653bde836be92036388a430",
+   "size": 3151,
+   "source": "90e87b7638b33863d9a9e451587d6bb4ae493bb4c07900d0c4dae7e95adbdff5"
+  },
+  "src.DBC_Loader.Frame": {
+   "package": false,
+   "sha256": "0c46d01791b6bc18c0270db55b61aeb1f4df55461a3c2403ce8a2296ab76aa38",
+   "size": 1949,
+   "source": "40dc036ef61fd7ad0887615bbcfdb03e866b9646d737f1fa22b3966894029760"
+  },
+  "src.DBC_Loader.Signal": {
+   "package": false,
+   "sha256": "655dbf1ac352c2a3067149be61d6db8f5dc6ee5e1b667fd84fb9cf149a3c4047",
+   "size": 2056,
+   "source": "a34064d5814099dfc73724feeef0668fe7f7ada6f89446b026a665d3365c4e68"
+  },
+  "src.DBC_Loader.SignalDB": {
+   "package": false,
+   "sha256": "77580d3d8ae548e64030353a2ca60b04d778dde957407895952b2ba9905ed292",
+   "size": 2465,
+   "source": "0396cb9a643af705ac7b720132f2f86cb29af544610a1c2deeba5e1184a912b8"
+  },
+  "src.Device": {
+   "package": false,
+   "sha256": "e0ea3ea86f33efc21435f7f0e84e7a314632f5995384bb089275a9cfe54953a1",
+   "size": 9090,
+   "source": "4ade1f5ea06cbd7d997b269eb4f07c0518c7286a944d0bcbe58d6c2bde976c2e"
+  },
+  "src.FWupdate": {
+   "package": false,
+   "sha256": "9cd749491a5f0d9cb292b6f150beb680a79bb71c61b8c6619138deb0147bc1c6",
+   "size": 8358,
+   "source": "88071ac6757244b17e12b10ca4b81b87187e530de769d2b217abaf1158a50451"
+  },
+  "src.FirmwareRelease": {
+   "package": false,
+   "sha256": "61f805cd33ea82bd213ce5fea686d9c9e59fadc26edb1beba7b2c97ba3a7d149",
+   "size": 3268,
+   "source": "fe9456e397d6e583adcd3cb7e31d51f7a720c9a857d92fc3ae7e500f6d8ba0b1"
+  },
+  "src.Functions": {
+   "package": false,
+   "sha256": "1f4272db10f426cd309cb155554be5f78a2f45a9fdb76b3817e060466983c64f",
+   "size": 24816,
+   "source": "fed1fcefe658edd3c7841d005a266456c0a6fd3f89e7d28b26b02685086114a3"
+  },
+  "src.GUI_Functions.AnaIn": {
+   "package": false,
+   "sha256": "c10ff945e1aa992d494424c964259021f63dce1abcb0fdcfdebb70e270b34049",
+   "size": 3895,
+   "source": "9b3273d4632a9e065cc702e34b49268ddaef349562417d4a0d27a617b9f22135"
+  },
+  "src.GUI_Functions.AnaOut": {
+   "package": false,
+   "sha256": "7e8cb4a55443f1ef3227179767298dad8b534178ad49bda4f0f00272b32b3a63",
+   "size": 2217,
+   "source": "78ee92b33f55e1beda69c223b649629655dbe52be4efc05e6ff1153b1418319d"
+  },
+  "src.GUI_Functions.CAN": {
+   "package": false,
+   "sha256": "723f953450f4ad91e30f173b6f9c5660f82237dfde706bdcf9f6c7dacc4ddc22",
+   "size": 10109,
+   "source": "0792ea1e88a396653c0fba860755a5a38e44b3e5c5dce2fe081cacd75737e47c"
+  },
+  "src.GUI_Functions.CommonFunctions": {
+   "package": false,
+   "sha256": "9c0fcad755ed7a40050c9446af7c8b49ebd2f89700e99fad7e3df52026684f85",
+   "size": 17440,
+   "source": "a01cb95641d937f93bd14dacb863b43429655d2631789e6e397056f88aa177be"
+  },
+  "src.GUI_Functions.Constants": {
+   "package": false,
+   "sha256": "f9a4291264f2aab190ebbc38ba6e4b56916cf533ded651d6e65ba6d87e04969f",
+   "size": 1652,
+   "source": "45916ac975a08f6f046366815fd401aabe50b6db69c33881e609d86966aded43"
+  },
+  "src.GUI_Functions.DBW": {
+   "package": false,
+   "sha256": "9007f627a30ada2bb427a0c49c613a69d69c57ba61514cafb5c2560fa01e651e",
+   "size": 10635,
+   "source": "0d980435fb1e2d4eabe799a33bb37e1f4b7675846e6a962f99ecc9ed847a0947"
+  },
+  "src.GUI_Functions.DigIn": {
+   "package": false,
+   "sha256": "ae52e03a738b38c0d6fd9de020f69a969e70d6605464230c0929b63b80f5d976",
+   "size": 3383,
+   "source": "13b3360e4e28963357d70a7feb1c765b452593ba6cc0390dce56245e61a3dba4"
+  },
+  "src.GUI_Functions.DigOut": {
+   "package": false,
+   "sha256": "43ce666a7867ae114f02775b07affe0b5e7289c95cac1bc44889d856325aeefa",
+   "size": 2871,
+   "source": "2a458d3e835a8f23a684ba0c39a46f04387aeb6871c78d4f2b21538746ff1cf3"
+  },
+  "src.GUI_Functions.EWP": {
+   "package": false,
+   "sha256": "b09ecdf9915510d88d517102c555fa17633edf8639f5579f31b6c2058e2ad8cb",
+   "size": 5616,
+   "source": "2bd299c6050c74c36cd82198e8a6592def3cc8ba5157a7aa1d56c52b0693f8ec"
+  },
+  "src.GUI_Functions.HelpWindow": {
+   "package": false,
+   "sha256": "e66686d00de531f7204861fe111643a9a1e597f691f0b066039a7efe79f5fa93",
+   "size": 1138,
+   "source": "e2765ebb056b8b1723fd3d28c94612826e913b5cd819dd4384565e5ed6aa86c6"
+  },
+  "src.GUI_Functions.Logging": {
+   "package": false,
+   "sha256": "e31327ff41a511981a4ecce365bfff0d3428b5a38e120efbc10cdc613efd336a",
+   "size": 3268,
+   "source": "e337a18bffc192313eea41f13920235b7d1c7fd9f4a1572d0ef30947cb86a544"
+  },
+  "src.GUI_Functions.Logic": {
+   "package": false,
+   "sha256": "42aaeedf9f0750bfba2309d28058dfa6837beb5d95ac8bc7780d81a4b73536e7",
+   "size": 2465,
+   "source": "cf476b52380e19bb9cae5a57e5165a56da4e73fdf1d89c7517e94936dc85790e"
+  },
+  "src.GUI_Functions.Math": {
+   "package": false,
+   "sha256": "32cead45730beabe873b504417ca078ffce303758acce104b90f48a44e3230f9",
+   "size": 2095,
+   "source": "1ce2563c757482ac07155e00eb5fec0649244f9d4e21dfbb58256437b02437d4"
+  },
+  "src.GUI_Functions.Monitor": {
+   "package": false,
+   "sha256": "c283d1a01d7993d458cc26e12be9b196f03048a113f3b3543838199728f94292",
+   "size": 3015,
+   "source": "5491456a939229554214e2c91afb1ed5f725006fc15124ca4ef7e16e899f4e43"
+  },
+  "src.GUI_Functions.Notice": {
+   "package": false,
+   "sha256": "60699b220adecfb135756b5bb6c7ae64e941e7d53029ec9a1d86824238648739",
+   "size": 2405,
+   "source": "7973278c2d00e2c1bf84f4259e13fb9cada82307c75965699f8fc041bfdd803c"
+  },
+  "src.GUI_Functions.OBD": {
+   "package": false,
+   "sha256": "a3c35dbb0b9048e6b167f5fd3d8f4f91e8a9fe6deb39ab80dde1822d9e5fd990",
+   "size": 4036,
+   "source": "79a08cd98a4b917de73a142abb97dd9f429917b112872abd3efcbba5802b227a"
+  },
+  "src.GUI_Functions.PID": {
+   "package": false,
+   "sha256": "b63c3665202f87126badb0893b3a10184d288b00bd3083cde5e361dec959a0d3",
+   "size": 2833,
+   "source": "2d71a577f5591084ce61b80ce435b90cac1e77f5991feeb345fdbe3940d9e9d3"
+  },
+  "src.GUI_Functions.PageInfo": {
+   "package": false,
+   "sha256": "52b97479082633cd21b205bc4d8080f3dee3eef1e06384033012b0460ee81419",
+   "size": 1900,
+   "source": "c2207aeb50e639508d43b92064a42d88ead7aac3421a2bdf33cfede8a448445f"
+  },
+  "src.GUI_Functions.Pinout": {
+   "package": false,
+   "sha256": "34e2606738e0e3c3509a45d0e9bb98aa27c87d9258210d77fb9cfbb40043b993",
+   "size": 5282,
+   "source": "74ccbcb062fb6584a98adaebc53d94f316fdcef72ebcabb7703ed02d0ff459b5"
+  },
+  "src.GUI_Functions.PowerOut": {
+   "package": false,
+   "sha256": "a7bbdcd695b0625984c2e4d042d6619560f2b0d481e031a39378c20a36b57c21",
+   "size": 2423,
+   "source": "81ed608c2c6155eeb3a8d35036a5f34abacf470edb31c9b332aef4ef2d189685"
+  },
+  "src.GUI_Functions.Tab1In": {
+   "package": false,
+   "sha256": "d9a2f23d3aa3f4e2c871fe3b29ce666aacae9d731d7d7d5f3168bfedec8410d7",
+   "size": 2334,
+   "source": "cb395da40861be7b8cc7de43ae86e84de03ca5b1bd300e19e416c5fc344566ed"
+  },
+  "src.GUI_Functions.Tab2In": {
+   "package": false,
+   "sha256": "a3e30b3d951911f0d309d1a0c59616a9dfddea007da200516492658dd4e29380",
+   "size": 2003,
+   "source": "b604f5ccbe32326d225de54a22116fe95d8c55ca3baffa35b3b64f6fba63877f"
+  },
+  "src.GUI_Functions.Timer": {
+   "package": false,
+   "sha256": "507c6ad4fe8cb09df57c0da2fc717c15a97449f013d80cf0ac50452ad0769122",
+   "size": 2884,
+   "source": "88ad36d06c95d5556284aae461dff29605ab9b04c50fb936d6cd1158e3a4e3f7"
+  },
+  "src.Graphs": {
+   "package": false,
+   "sha256": "3603a6f49f61020931c75412f4d85f0021b57288c1be42cd916090645d1a368c",
+   "size": 2880,
+   "source": "76b91be2dc927472d1ecb34d8bf6f5fde4301d8ccd386f75adbbd90c5890801b"
+  },
+  "src.OBD": {
+   "package": false,
+   "sha256": "7228d706b2cff76235afb2999942b8994f44fc2968cdedb977153f1cb6d6799a",
+   "size": 678,
+   "source": "bbffaf46da80eb367e474924154b7d53a1c2d2d0af2de0e0ed54f9520ff7ce16"
+  },
+  "src.PatchUpdate": {
+   "package": false,
+   "sha256": "d58da1a8e4d360cd0c21b2b595ba21ebe80726b1c9f61fd9871b53b2c4228b0f",
+   "size": 8737,
+   "source": "2d1c416a2a7f3be816816673d9b41779a881d0e604b421f986fc81becaf0b077"
+  },
+  "src.Serial": {
+   "package": false,
+   "sha256": "ef57fb94fcc81eec2342e1b2aabf13ef1d53ecaa940d9153ce311f766612494f",
+   "size": 6528,
+   "source": "426c00772f24d0a2b0e64cfe65c3e75a361a2a29de2550bffd1aa1bda0a18dc4"
+  },
+  "src.Settings": {
+   "package": false,
+   "sha256": "19d543fca958dd7128a73291be7e07615b5971fd9a7bb7b32aa2a67525a24ed3",
+   "size": 2369,
+   "source": "2ccbb0e005396ae47a530a1b4ff180eda833261da25084fac76237cbcb1edd5b"
+  },
+  "src.Updater": {
+   "package": false,
+   "sha256": "582703dda5f704c4e8c80daa8613ddfe74726a0ac0d14cac9ef3880520d3a990",
+   "size": 11904,
+   "source": "5fdf3d3be062cf2cccd4cc2d3883a9a0fe46043e932aea26415d989165c2aa19"
+  },
+  "src.ui_interface": {
+   "package": false,
+   "sha256": "2e51a4e56331a6367a68a16cf0ce991d51c1d580a4a9b210ada959997144fdd2",
+   "size": 54127,
+   "source": "c7c3dd64aac5109d88a6763717dbaed21ea94b7d663dc4bb1aefa47db6a9c12e"
+  },
+  "src.version": {
+   "package": false,
+   "sha256": "df0802d2ff1711e47c6102cf0e63f472fe595f2c9c55d83d68f6e15ac5e598e1",
+   "size": 196,
+   "source": "afa3751dce540bb3335a41b0338bb5540f621ec24d71b5929898f20a743825a3"
+  }
+ },
+ "notes": "Fusion can now download and install the latest firmware for your device. Throttle calibration tells you if the motor wires are the wrong way round. From this version on, most Fusion updates are small and install by themselves.",
+ "platform": "d6ff269c7563e9a10310bf317cd391062faad9db667037d5767e926dd23eb048",
+ "platform_parts": {
+  "binaries": "c86a1eed16f8bd55a8389194c71183b63d41111cbf5384cad23859714685b345",
+  "boot": "ac773113f0036d268dddce83b17ceb117704aa3a3565a852f71a9928a6f3abe5",
+  "data": "2d6c1214d81889b64029cdc9317b59d9fa68ace6e8e35a29a20c28535a1e1a9d",
+  "pyinstaller": "6.12.0",
+  "python": "cp312-cb0d0d0a",
+  "stdlib": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "third_party": "419d6396e551b41ab944dedc209cc57e9d8bdf58a742545e11a329ccfd905d31"
+ },
+ "product": "fusion",
+ "published": "2026-12-17T07:32:39Z",
+ "schema": 1,
+ "version": "1.1.2"
+}

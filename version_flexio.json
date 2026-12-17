@@ -1,5 +1,5 @@
 {
-  "version": "1.1.1",
+  "version": "1.1.2",
   "download_url": "https://github.com/DigiTuneLtd/Public_Releases/raw/main/DigiTune_Fusion_Setup.exe",
-  "notes": "Add auto-update and help"
+  "notes": "Fusion can now download and install the latest firmware for your device. Throttle calibration tells you if the motor wires are the wrong way round. From this version on, most Fusion updates are small and install by themselves."
 }
