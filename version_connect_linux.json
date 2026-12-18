@@ -1,7 +1,7 @@
 {
-  "version": "1.2.25",
-  "latest_version": "1.2.25",
+  "version": "1.2.26",
+  "latest_version": "1.2.26",
   "download_url": "https://github.com/DigiTuneLtd/Public_Releases/raw/main/DigiTune_Connect-x86_64.tar.gz",
-  "notes": "First release for Linux, now as a .tar.gz: extract it and double-click the AppImage inside. The app adds itself to the applications menu, opens DigiTune files when double-clicked, and offers to fix access to the ECU's USB port when Linux blocks it.",
-  "built_from": "8bb29b420183461661fed23b79d5210150cd5fd7"
+  "notes": "Spoken lean warnings no longer come from a failed wideband, logs are listed by the date they were recorded, there is a new Ignition log preset, and the cranking test when setting up a new tune is safer. GTS records a connected ECU automatically.",
+  "built_from": "77d4eb4aa8d33ef9c454a53abee026af3f0b6bbf"
 }
