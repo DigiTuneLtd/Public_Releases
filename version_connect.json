@@ -1,7 +1,7 @@
 {
-  "version": "1.2.24",
-  "latest_version": "1.2.24",
+  "version": "1.2.26",
+  "latest_version": "1.2.26",
   "download_url": "https://github.com/DigiTuneLtd/Public_Releases/raw/main/DigiTune_Connect_Setup.exe",
-  "notes": "Improved multi car UI and VVT tuning.",
-  "built_from": "01451c27b4b14470476cd0037dc1c7b94f5f20e9"
+  "notes": "Spoken lean warnings no longer come from a failed wideband, logs are listed by the date they were recorded, there is a new Ignition log preset, and the cranking test when setting up a new tune is safer. GTS records a connected ECU automatically.",
+  "built_from": "77d4eb4aa8d33ef9c454a53abee026af3f0b6bbf"
 }
