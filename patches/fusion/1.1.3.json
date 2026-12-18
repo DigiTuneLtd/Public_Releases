@@ -1,0 +1,319 @@
+{
+ "blob_dir": "patches/fusion/blobs/cp312-cb0d0d0a",
+ "data": {
+  "help/analogue-inputs.html": "5b92879330ec1bdc20066dbb014a145a2c88914837400ea100ac64c60a2d261a",
+  "help/analogue-outputs.html": "13c875379f077089455b3c8913f5f2be247eaad0cb381c661afa47cd459e84ab",
+  "help/can-receive.html": "ba39364856aa3756c916884a2d2a1bf0eb0657ddb9d29d2153a471620d1aba8b",
+  "help/can-transmit.html": "463a5392ca3dec9e9b8d815f0512dfa6e2111e7603ac27f013127c91719a54c1",
+  "help/config-files.html": "72cedf8a677380290edd1873c7d8a923c29a46d56a37f36d82069f95763f7838",
+  "help/constants.html": "3bfd062a5119b5b3db50298c32728e47ae2513b317d08afeb9ae70ffd7655b45",
+  "help/dbw.html": "2a3f30d14fde77b8e5914a79a5d1a9cedf6483edb398d6816d824c4e90a58f10",
+  "help/digital-inputs.html": "58afa6ee770064559cbafdece5746e3974ad04189a8b9f080b127d5a097c81cf",
+  "help/digital-outputs.html": "87a67c20f3ad8c0b5c8186a54653f9daacd9004ad20a1c72acf5bc84734fa179",
+  "help/firmware-update.html": "6f3381906aed64db9cf948d8474ce2729360345f2ef0d192c9e66d1e5a1275fe",
+  "help/index.html": "c715a117b24cc9ebe3861ce44e46e9602febf04d39d0933b22b58e2aebe1a337",
+  "help/logging.html": "773f9492e30332e22a5211ccf96d5f540d8d3b5b939b7d5393cf8fba738c7984",
+  "help/logic.html": "2a74aa3ebcb6be5c68d076491bb9b5661cd53a13667aa4a4b089a761edb527e7",
+  "help/math.html": "5a0b8d9fdc869e632396dde3d8755e840dbe79250d09d4e01a623d4c2800951c",
+  "help/monitor.html": "07c2c4bf05a070176956545cb31c837133995b6c8547766424f9a86082f4f902",
+  "help/obd.html": "0b60d0855d06166cf1deed7624d1c927597ed9828ea53cc3902977d9c04a2420",
+  "help/pid.html": "08aa1e2a53bb0bdf72bee6c1afb1b262ea0896fb466279ff2df54715ad1a485f",
+  "help/pinout.html": "3fcfbecab32bd64d95693bebcb8ab766892f07b506f80f01080c5021d50f5c87",
+  "help/power-outputs.html": "bcf1691214e77b51066110d2f3930be60d11dc14a1f219ca5384ae49eb9117f0",
+  "help/quick-start.html": "a6da008d46e843e93d913f18b534511024099554da50b81e1e8702edc0e3877a",
+  "help/timers.html": "024d6696ce0cdffcde23d6ca78c3a0188d59e3b046257b861d917f90fb55fe19"
+ },
+ "data_sizes": {
+  "help/analogue-inputs.html": 1068,
+  "help/analogue-outputs.html": 981,
+  "help/can-receive.html": 1442,
+  "help/can-transmit.html": 1344,
+  "help/config-files.html": 1055,
+  "help/constants.html": 803,
+  "help/dbw.html": 2581,
+  "help/digital-inputs.html": 1205,
+  "help/digital-outputs.html": 1114,
+  "help/firmware-update.html": 1224,
+  "help/index.html": 1626,
+  "help/logging.html": 1121,
+  "help/logic.html": 1224,
+  "help/math.html": 998,
+  "help/monitor.html": 1055,
+  "help/obd.html": 1172,
+  "help/pid.html": 1654,
+  "help/pinout.html": 832,
+  "help/power-outputs.html": 1072,
+  "help/quick-start.html": 1536,
+  "help/timers.html": 1276
+ },
+ "format": "digitune-app-patch",
+ "modules": {
+  "src.AppPatch": {
+   "package": false,
+   "sha256": "2d10b258e734b3b64eb149f75e09f5bda51ad7044a0502c01b76d695e526676f",
+   "size": 13383,
+   "source": "ab6f150158919255100a5a0d80eb5a68231a497d5e3bbc918be923d9059a607c"
+  },
+  "src.ConfigClasses": {
+   "package": false,
+   "sha256": "e2c8dc15ae87063f425ab1bbb22528b4034f85fa6d273a0c16046170a25a8f8d",
+   "size": 17116,
+   "source": "b5619497b96eeb6ad175b29fac3a8a3bfb7ffeacdb8c2d52827909edf3efc366"
+  },
+  "src.ConfigFiles": {
+   "package": false,
+   "sha256": "9706bdf4c609345da4cd20f5668cac8b283c9812a6f09b6b724d4b0ed3643909",
+   "size": 5955,
+   "source": "58c98bd0287b0461737fab760cbacf744e3187a2e60219af0f7bf22bf77e92ae"
+  },
+  "src.DBC_Loader.DBCLoader": {
+   "package": false,
+   "sha256": "d3e70a735611ff7fdd748750db7d192bb43a9b8f2653bde836be92036388a430",
+   "size": 3151,
+   "source": "90e87b7638b33863d9a9e451587d6bb4ae493bb4c07900d0c4dae7e95adbdff5"
+  },
+  "src.DBC_Loader.Frame": {
+   "package": false,
+   "sha256": "0c46d01791b6bc18c0270db55b61aeb1f4df55461a3c2403ce8a2296ab76aa38",
+   "size": 1949,
+   "source": "40dc036ef61fd7ad0887615bbcfdb03e866b9646d737f1fa22b3966894029760"
+  },
+  "src.DBC_Loader.Signal": {
+   "package": false,
+   "sha256": "655dbf1ac352c2a3067149be61d6db8f5dc6ee5e1b667fd84fb9cf149a3c4047",
+   "size": 2056,
+   "source": "a34064d5814099dfc73724feeef0668fe7f7ada6f89446b026a665d3365c4e68"
+  },
+  "src.DBC_Loader.SignalDB": {
+   "package": false,
+   "sha256": "77580d3d8ae548e64030353a2ca60b04d778dde957407895952b2ba9905ed292",
+   "size": 2465,
+   "source": "0396cb9a643af705ac7b720132f2f86cb29af544610a1c2deeba5e1184a912b8"
+  },
+  "src.Device": {
+   "package": false,
+   "sha256": "246d941956c15166695f2973bab30735033b1d240d230445493d99674e29d8d4",
+   "size": 9242,
+   "source": "09bb1569b4797c3bc43b7770809a3fbd50484406c35ad11bad289ae96f7f68ff"
+  },
+  "src.FWupdate": {
+   "package": false,
+   "sha256": "9cd749491a5f0d9cb292b6f150beb680a79bb71c61b8c6619138deb0147bc1c6",
+   "size": 8358,
+   "source": "88071ac6757244b17e12b10ca4b81b87187e530de769d2b217abaf1158a50451"
+  },
+  "src.FirmwareRelease": {
+   "package": false,
+   "sha256": "61f805cd33ea82bd213ce5fea686d9c9e59fadc26edb1beba7b2c97ba3a7d149",
+   "size": 3268,
+   "source": "fe9456e397d6e583adcd3cb7e31d51f7a720c9a857d92fc3ae7e500f6d8ba0b1"
+  },
+  "src.Functions": {
+   "package": false,
+   "sha256": "1f4272db10f426cd309cb155554be5f78a2f45a9fdb76b3817e060466983c64f",
+   "size": 24816,
+   "source": "fed1fcefe658edd3c7841d005a266456c0a6fd3f89e7d28b26b02685086114a3"
+  },
+  "src.GUI_Functions.AnaIn": {
+   "package": false,
+   "sha256": "c10ff945e1aa992d494424c964259021f63dce1abcb0fdcfdebb70e270b34049",
+   "size": 3895,
+   "source": "9b3273d4632a9e065cc702e34b49268ddaef349562417d4a0d27a617b9f22135"
+  },
+  "src.GUI_Functions.AnaOut": {
+   "package": false,
+   "sha256": "d6ca084b14e321591dcc5f6ebb67e4bc6ea4865d02e68d34786bdbc6c55e5130",
+   "size": 2237,
+   "source": "a0e20a810be33fb2e42a9328673ed431f5cfb5c60ec7aee4acb8bfdc24d7a91e"
+  },
+  "src.GUI_Functions.CAN": {
+   "package": false,
+   "sha256": "723f953450f4ad91e30f173b6f9c5660f82237dfde706bdcf9f6c7dacc4ddc22",
+   "size": 10109,
+   "source": "0792ea1e88a396653c0fba860755a5a38e44b3e5c5dce2fe081cacd75737e47c"
+  },
+  "src.GUI_Functions.CommonFunctions": {
+   "package": false,
+   "sha256": "91b75f81f6df3e97d3fb51bec56150dec1328d4b18d8809a775b5b1f5a89e226",
+   "size": 17678,
+   "source": "481ec843c2ffc0698e4f4bfff6c92c72d38c42b8f6707fe58ef51a6e78edc5cc"
+  },
+  "src.GUI_Functions.Constants": {
+   "package": false,
+   "sha256": "f9a4291264f2aab190ebbc38ba6e4b56916cf533ded651d6e65ba6d87e04969f",
+   "size": 1652,
+   "source": "45916ac975a08f6f046366815fd401aabe50b6db69c33881e609d86966aded43"
+  },
+  "src.GUI_Functions.DBW": {
+   "package": false,
+   "sha256": "9007f627a30ada2bb427a0c49c613a69d69c57ba61514cafb5c2560fa01e651e",
+   "size": 10635,
+   "source": "0d980435fb1e2d4eabe799a33bb37e1f4b7675846e6a962f99ecc9ed847a0947"
+  },
+  "src.GUI_Functions.DigIn": {
+   "package": false,
+   "sha256": "ae52e03a738b38c0d6fd9de020f69a969e70d6605464230c0929b63b80f5d976",
+   "size": 3383,
+   "source": "13b3360e4e28963357d70a7feb1c765b452593ba6cc0390dce56245e61a3dba4"
+  },
+  "src.GUI_Functions.DigOut": {
+   "package": false,
+   "sha256": "f6b4951ca11de04254e3800c43e0a0eb038e10c67d15ff3a4a15b3b4832fcdda",
+   "size": 2891,
+   "source": "ee1d4f4879bf84c30f3b616ec90b431b359f918a68e52bfbc8b38103385d57eb"
+  },
+  "src.GUI_Functions.EWP": {
+   "package": false,
+   "sha256": "b09ecdf9915510d88d517102c555fa17633edf8639f5579f31b6c2058e2ad8cb",
+   "size": 5616,
+   "source": "2bd299c6050c74c36cd82198e8a6592def3cc8ba5157a7aa1d56c52b0693f8ec"
+  },
+  "src.GUI_Functions.HelpWindow": {
+   "package": false,
+   "sha256": "e66686d00de531f7204861fe111643a9a1e597f691f0b066039a7efe79f5fa93",
+   "size": 1138,
+   "source": "e2765ebb056b8b1723fd3d28c94612826e913b5cd819dd4384565e5ed6aa86c6"
+  },
+  "src.GUI_Functions.Logging": {
+   "package": false,
+   "sha256": "afaa07d8a69bce1eb0a08c2505baf714a97758182194b7ebebf97f34754b1937",
+   "size": 3368,
+   "source": "6c5b1bff6c2ceddfe29c1a4085d57e61acc0eae2fb6c3862dd4d42597be0183c"
+  },
+  "src.GUI_Functions.Logic": {
+   "package": false,
+   "sha256": "19284419a8518de5b74b38bca4fd2efc17b1fda029251e3b29078293a22972d5",
+   "size": 2662,
+   "source": "f7b5a4d1d1018047527a993b1592b85ba23544e68ff89af4c2116710377bd8d2"
+  },
+  "src.GUI_Functions.Math": {
+   "package": false,
+   "sha256": "32cead45730beabe873b504417ca078ffce303758acce104b90f48a44e3230f9",
+   "size": 2095,
+   "source": "1ce2563c757482ac07155e00eb5fec0649244f9d4e21dfbb58256437b02437d4"
+  },
+  "src.GUI_Functions.Monitor": {
+   "package": false,
+   "sha256": "c283d1a01d7993d458cc26e12be9b196f03048a113f3b3543838199728f94292",
+   "size": 3015,
+   "source": "5491456a939229554214e2c91afb1ed5f725006fc15124ca4ef7e16e899f4e43"
+  },
+  "src.GUI_Functions.Notice": {
+   "package": false,
+   "sha256": "60699b220adecfb135756b5bb6c7ae64e941e7d53029ec9a1d86824238648739",
+   "size": 2405,
+   "source": "7973278c2d00e2c1bf84f4259e13fb9cada82307c75965699f8fc041bfdd803c"
+  },
+  "src.GUI_Functions.OBD": {
+   "package": false,
+   "sha256": "9b90f1baa6ad6df7d6ce11847997248a469f129044a68d23c41e4686b71de089",
+   "size": 4032,
+   "source": "54bfd05ef838fcfd5cf6a65f830d5dcbf341abb926234d5633403f26e0b1595a"
+  },
+  "src.GUI_Functions.PID": {
+   "package": false,
+   "sha256": "9a1f85a41999619df187ecda09cd3c23c90b6f7d3e138260b0a3a0855666c90d",
+   "size": 2923,
+   "source": "b8b7e7a749ee6b61ac9a86191678b81ff93b7ac2bf8cf0915d3e1f5c5a5da1fd"
+  },
+  "src.GUI_Functions.PageInfo": {
+   "package": false,
+   "sha256": "52b97479082633cd21b205bc4d8080f3dee3eef1e06384033012b0460ee81419",
+   "size": 1900,
+   "source": "c2207aeb50e639508d43b92064a42d88ead7aac3421a2bdf33cfede8a448445f"
+  },
+  "src.GUI_Functions.Pinout": {
+   "package": false,
+   "sha256": "34e2606738e0e3c3509a45d0e9bb98aa27c87d9258210d77fb9cfbb40043b993",
+   "size": 5282,
+   "source": "74ccbcb062fb6584a98adaebc53d94f316fdcef72ebcabb7703ed02d0ff459b5"
+  },
+  "src.GUI_Functions.PowerOut": {
+   "package": false,
+   "sha256": "a7bbdcd695b0625984c2e4d042d6619560f2b0d481e031a39378c20a36b57c21",
+   "size": 2423,
+   "source": "81ed608c2c6155eeb3a8d35036a5f34abacf470edb31c9b332aef4ef2d189685"
+  },
+  "src.GUI_Functions.Tab1In": {
+   "package": false,
+   "sha256": "d9a2f23d3aa3f4e2c871fe3b29ce666aacae9d731d7d7d5f3168bfedec8410d7",
+   "size": 2334,
+   "source": "cb395da40861be7b8cc7de43ae86e84de03ca5b1bd300e19e416c5fc344566ed"
+  },
+  "src.GUI_Functions.Tab2In": {
+   "package": false,
+   "sha256": "a3e30b3d951911f0d309d1a0c59616a9dfddea007da200516492658dd4e29380",
+   "size": 2003,
+   "source": "b604f5ccbe32326d225de54a22116fe95d8c55ca3baffa35b3b64f6fba63877f"
+  },
+  "src.GUI_Functions.Timer": {
+   "package": false,
+   "sha256": "507c6ad4fe8cb09df57c0da2fc717c15a97449f013d80cf0ac50452ad0769122",
+   "size": 2884,
+   "source": "88ad36d06c95d5556284aae461dff29605ab9b04c50fb936d6cd1158e3a4e3f7"
+  },
+  "src.Graphs": {
+   "package": false,
+   "sha256": "3603a6f49f61020931c75412f4d85f0021b57288c1be42cd916090645d1a368c",
+   "size": 2880,
+   "source": "76b91be2dc927472d1ecb34d8bf6f5fde4301d8ccd386f75adbbd90c5890801b"
+  },
+  "src.OBD": {
+   "package": false,
+   "sha256": "f36f28a23b82e1e96ee85b4e6b4e56f067392257af91f4f4f9c9c833af285309",
+   "size": 612,
+   "source": "21e1e2c8c2170704b74c7950551b059e7fb2b110de26a120db21a5d3b03d6fc5"
+  },
+  "src.PatchUpdate": {
+   "package": false,
+   "sha256": "d58da1a8e4d360cd0c21b2b595ba21ebe80726b1c9f61fd9871b53b2c4228b0f",
+   "size": 8737,
+   "source": "2d1c416a2a7f3be816816673d9b41779a881d0e604b421f986fc81becaf0b077"
+  },
+  "src.Serial": {
+   "package": false,
+   "sha256": "ef57fb94fcc81eec2342e1b2aabf13ef1d53ecaa940d9153ce311f766612494f",
+   "size": 6528,
+   "source": "426c00772f24d0a2b0e64cfe65c3e75a361a2a29de2550bffd1aa1bda0a18dc4"
+  },
+  "src.Settings": {
+   "package": false,
+   "sha256": "19d543fca958dd7128a73291be7e07615b5971fd9a7bb7b32aa2a67525a24ed3",
+   "size": 2369,
+   "source": "2ccbb0e005396ae47a530a1b4ff180eda833261da25084fac76237cbcb1edd5b"
+  },
+  "src.Updater": {
+   "package": false,
+   "sha256": "582703dda5f704c4e8c80daa8613ddfe74726a0ac0d14cac9ef3880520d3a990",
+   "size": 11904,
+   "source": "5fdf3d3be062cf2cccd4cc2d3883a9a0fe46043e932aea26415d989165c2aa19"
+  },
+  "src.ui_interface": {
+   "package": false,
+   "sha256": "20cf0375396fc679f4624f453608ccc3f1ff576b8af53464d461b287ec43fad6",
+   "size": 54504,
+   "source": "c060a5c0044356b9b8b3cccd8f414f322986c6dcc871ea0ddeaaf4a339c7d6c2"
+  },
+  "src.version": {
+   "package": false,
+   "sha256": "67c106aa0d0bc97052e7da37168fd394382e030f19f252e0849effa8fdf87b46",
+   "size": 196,
+   "source": "13c10d1ab870f894f36ef2a98d471c90d135100e736bb487102bb527fa819f5e"
+  }
+ },
+ "notes": "Saved configurations now include digital outputs, logging and OBD settings. Logic functions can compare with a typed constant, and PID controllers have an Output when Off setting. Fixes to the power output and analogue output pages, CAN signal headings and the help pages. Use with firmware 1.2.0, which this version offers when your unit connects.",
+ "platform": "036c8fd7d2d66fcee5f747fb9c0dff4f2150e74fd525da0d423e2a242f4451e2",
+ "platform_parts": {
+  "binaries": "c86a1eed16f8bd55a8389194c71183b63d41111cbf5384cad23859714685b345",
+  "boot": "ac773113f0036d268dddce83b17ceb117704aa3a3565a852f71a9928a6f3abe5",
+  "data": "59649227b47f42cecce35db363bc7b2d6f97c1f2ffcad2e509d99328cdf32131",
+  "pyinstaller": "6.12.0",
+  "python": "cp312-cb0d0d0a",
+  "stdlib": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "third_party": "80cee4e3a7a03ef72d93751302c640fd0835707bb45d61cf8925a56ed56dc674"
+ },
+ "product": "fusion",
+ "published": "2026-12-18T22:37:11Z",
+ "schema": 1,
+ "version": "1.1.3"
+}

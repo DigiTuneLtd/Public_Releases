@@ -1,5 +1,5 @@
 {
-  "version": "1.1.2",
+  "version": "1.1.3",
   "download_url": "https://github.com/DigiTuneLtd/Public_Releases/raw/main/DigiTune_Fusion_Setup.exe",
-  "notes": "Fusion can now download and install the latest firmware for your device. Throttle calibration tells you if the motor wires are the wrong way round. From this version on, most Fusion updates are small and install by themselves."
+  "notes": "Saved configurations now include digital outputs, logging and OBD settings. Logic functions can compare with a typed constant, and PID controllers have an Output when Off setting. Fixes to the power output and analogue output pages, CAN signal headings and the help pages. Use with firmware 1.2.0, which this version offers when your unit connects."
 }
