@@ -1,7 +1,7 @@
 {
   "version": "1.2.26",
-  "latest_version": "1.2.26",
+  "latest_version": "1.2.27",
   "download_url": "https://github.com/DigiTuneLtd/Public_Releases/raw/main/DigiTune_Connect-x86_64.tar.gz",
-  "notes": "Spoken lean warnings no longer come from a failed wideband, logs are listed by the date they were recorded, there is a new Ignition log preset, and the cranking test when setting up a new tune is safer. GTS records a connected ECU automatically.",
-  "built_from": "77d4eb4aa8d33ef9c454a53abee026af3f0b6bbf"
+  "notes": "Live auto-tuning now handles a failing wideband sensor better: closed-loop correction stays off while the sensor is not working, and comes back on once it is. Connect also asks before the new-tune setup is run again on a car that already has a tune from us, and recordings check the ECU's map again when they start.",
+  "built_from": "bf391f87b05f558c439f4191989442fcc328481c"
 }
