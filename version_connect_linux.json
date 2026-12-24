@@ -1,5 +1,5 @@
 {
-  "version": "1.2.26",
+  "version": "1.2.27",
   "latest_version": "1.2.27",
   "download_url": "https://github.com/DigiTuneLtd/Public_Releases/raw/main/DigiTune_Connect-x86_64.tar.gz",
   "notes": "Live auto-tuning now handles a failing wideband sensor better: closed-loop correction stays off while the sensor is not working, and comes back on once it is. Connect also asks before the new-tune setup is run again on a car that already has a tune from us, and recordings check the ECU's map again when they start.",
