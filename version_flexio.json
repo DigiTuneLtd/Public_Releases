@@ -1,0 +1,5 @@
+{
+  "version": "1.1.3",
+  "download_url": "https://github.com/DigiTuneLtd/Public_Releases/raw/main/DigiTune_Fusion_Setup.exe",
+  "notes": "Saved configurations now include digital outputs, logging and OBD settings. Logic functions can compare with a typed constant, and PID controllers have an Output when Off setting. Fixes to the power output and analogue output pages, CAN signal headings and the help pages. Use with firmware 1.2.0, which this version offers when your unit connects."
+}
